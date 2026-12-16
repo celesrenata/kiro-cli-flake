@@ -19,7 +19,7 @@
           };
           
           archInfo = {
-            x86_64-linux = { variant = "x86_64"; hash = "sha256-+AS5mBgX1nDUZaNJwzb+BQ/Pqf0Rxrfa7TKj+40CBQI="; };
+            x86_64-linux = { variant = "x86_64"; hash = "sha256-kWQLEtqTEH5JtqLi9BB0AFUUtu9llAt/ix5f4rHQGVw="; };
             aarch64-linux = { variant = "aarch64"; hash = "sha256-XmqfrdgIGS2D08K3AM117hKYQ8WitdNlMRMenVDTl94"; };
           }.${system};
           
